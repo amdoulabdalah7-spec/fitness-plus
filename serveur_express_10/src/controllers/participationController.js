@@ -24,7 +24,7 @@ const inscrireAdherent = async (req, res) =>{
         
         if(!result.success){
             if(result.error == 'ADHERENT_NON_TROUVE') return res.status(404).json({message: 'Adhérent non trouvé'});
-            if(result.error == 'ADHERENT_DEJA_INSCRIT') return res.status(400).json({message: 'Adherent déjà isncrit à la séance'});
+            if(result.error == 'ADHERENT_DEJA_INSCRIT') return res.status(400).json({message: 'Adhérent déjà inscrit à la séance'});
             if(result.error == 'AUCUNE_PLACE') return res.status(400).json({message: 'il, n`y a aucune place disponible'});
             if(result.error == 'SEANCE_COMMENCEE') return res.status(400).json({message: 'Impossible de s`inscrire : La séance a déjà commencé'});
         }
