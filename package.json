@@ -1,0 +1,23 @@
+{
+  "name": "fitnes-",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:pack": "vite build && tar --exclude=node_modules --exclude=.env --exclude=fitness_export.sql -czf fitness-deploy.tar.gz dist serveur_express_10"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "lucide-vue-next": "^1.0.0",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.44",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.10",
+    "vite": "^8.3.6"
+  }
+}
